@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me - 王文捷</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "PingFang SC", "Microsoft Yahei", sans-serif;
+        }
+        body {
+            width: 1920px;
+            height: 1080px;
+            background: #fdf6e3;
+            background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%23d6b88e' fill-opacity='0.2' fill-rule='evenodd'/%3E%3C/svg%3E");
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+        .container {
+            width: 85%;
+            height: 85%;
+            background: rgba(255, 255, 255, 0.85);
+            border-radius: 12px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+            border: 2px solid #e8d5b7;
+            display: flex;
+            position: relative;
+        }
+        .container::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%239C92AC' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+            pointer-events: none;
+            opacity: 0.3;
+        }
+        .left-panel {
+            width: 35%;
+            background: linear-gradient(160deg, #f4a261 0%, #e76f51 100%);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 40px;
+            border-radius: 12px 0 0 12px;
+            position: relative;
+        }
+        .avatar-wrapper {
+            width: 280px;
+            height: 280px;
+            border-radius: 50%;
+            padding: 8px;
+            background: white;
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+            margin-bottom: 30px;
+        }
+        .avatar {
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            object-fit: cover;
+            filter: sepia(10%) contrast(1.05);
+        }
+        .name {
+            font-size: 52px;
+            font-weight: 700;
+            color: white;
+            letter-spacing: 2px;
+            margin-bottom: 12px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.15);
+        }
+        .subtitle {
+            font-size: 24px;
+            color: rgba(255, 255, 255, 0.9);
+            font-weight: 300;
+        }
+        .right-panel {
+            width: 65%;
+            padding: 60px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            position: relative;
+        }
+        .section-title {
+            font-size: 40px;
+            font-weight: 600;
+            color: #e76f51;
+            margin-bottom: 24px;
+            border-bottom: 3px solid #f4a261;
+            padding-bottom: 8px;
+            display: inline-block;
+        }
+        .intro-text {
+            font-size: 24px;
+            line-height: 1.9;
+            color: #4a4a4a;
+            margin-bottom: 40px;
+        }
+        .tags-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+            margin-bottom: 40px;
+        }
+        .tag {
+            padding: 12px 24px;
+            background: #f4a261;
+            color: white;
+            border-radius: 30px;
+            font-size: 20px;
+            box-shadow: 0 2px 8px rgba(231, 111, 81, 0.2);
+            transition: all 0.3s ease;
+        }
+        .tag:hover {
+            background: #e76f51;
+            transform: translateY(-3px);
+            box-shadow: 0 4px 12px rgba(231, 111, 81, 0.3);
+        }
+        .contact-info {
+            font-size: 22px;
+            color: #666;
+            line-height: 1.8;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="left-panel">
+            <div class="avatar-wrapper">
+                <!-- 已替换为你提供的图片链接 -->
+                <img src="https://p11-flow-imagex-download-sign.byteimg.com/tos-cn-i-a9rns2rl98/48735d9bba4e426781f89f15c27ca2bf.jpg~tplv-a9rns2rl98-24:720:720.jpg?lk3s=8e244e95&rcl=20260314195912DCB45BC0DCB1019EA9AB&rrcfp=8a172a1a&x-expires=1774094352&x-signature=chrdmlql7qk7uC2JpiT6%2BeIWQ4c%3D" alt="王文捷" class="avatar">
+            </div>
+            <div class="name">王文捷</div>
+            <div class="subtitle">广东工业大学 · 美术艺术生</div>
+        </div>
+        <div class="right-panel">
+            <div class="section-title">About Me</div>
+            <p class="intro-text">
+                你好，我是王文捷，一名热爱视觉表达的美术艺术生。<br>
+                我擅长用画笔与设计工具捕捉生活中的灵感，也喜欢探索前端开发，将艺术审美与代码逻辑结合，创造有温度的数字作品。<br>
+                无论是手绘草稿、产品设计，还是交互网页，我都享受从创意到落地的完整过程。
+            </p>
+
+            <div class="section-title">My Interests</div>
+            <div class="tags-container">
+                <span class="tag">🎨 绘画创作</span>
+                <span class="tag">📦 产品设计</span>
+                <span class="tag">💻 前端开发</span>
+                <span class="tag">🎮 游戏设计</span>
+                <span class="tag">📸 摄影记录</span>
+            </div>
+
+            <div class="section-title">Contact</div>
+            <div class="contact-info">
+                📧 Email: wangwenjie@example.com<br>
+                🎨 作品集: https://example.com/portfolio<br>
+                💬 欢迎交流设计与创作想法！
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // 页面加载淡入效果
+        document.addEventListener('DOMContentLoaded', () => {
+            const container = document.querySelector('.container');
+            container.style.opacity = '0';
+            container.style.transform = 'translateY(20px)';
+            setTimeout(() => {
+                container.style.transition = 'opacity 0.8s ease, transform 0.8s ease';
+                container.style.opacity = '1';
+                container.style.transform = 'translateY(0)';
+            }, 150);
+        });
+    </script>
+</body>
+</html>
